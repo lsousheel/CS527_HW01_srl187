@@ -1,0 +1,207 @@
+country_code,country,athlete_count,avg_age,age_variance,min_age,max_age,total_medals,medals_per_athlete,age_diversity_quartile
+GRN,Grenada,6,25.3,31.27,17,32,2,0.33,High
+AUS,Australia,503,26.9,31.81,14,70,121,0.24,High
+BRA,Brazil,296,28.1,31.83,17,52,67,0.23,High
+TOG,Togo,5,24.7,32.18,17,32,0,0.0,High
+ERI,Eritrea,11,24.1,32.27,17,38,0,0.0,High
+PAK,Pakistan,7,25.0,32.39,19,37,1,0.14,High
+QAT,Qatar,13,28.4,32.42,21,41,1,0.08,High
+TTO,"Trinidad and Tobago",17,25.2,32.77,17,37,0,0.0,High
+VAN,Vanuatu,6,24.2,33.8,19,35,0,0.0,High
+CUB,Cuba,61,27.7,34.1,18,47,9,0.15,High
+ESP,Spain,403,27.5,34.21,16,65,82,0.2,High
+SMR,"San Marino",5,25.8,34.3,20,36,0,0.0,High
+POR,Portugal,76,29.3,34.52,18,46,5,0.07,High
+CAN,Canada,337,27.2,35.33,15,61,55,0.16,High
+LTU,Lithuania,51,28.9,35.37,17,52,7,0.14,High
+BOL,Bolivia,4,26.8,35.91,20,36,0,0.0,High
+SRI,"Sri Lanka",6,24.9,35.93,20,38,0,0.0,High
+TAN,Tanzania,7,27.8,36.13,18,38,0,0.0,High
+COL,Colombia,88,27.8,37.39,17,60,4,0.04,High
+CYP,Cyprus,15,26.9,37.4,16,40,1,0.07,High
+GBS,Guinea-Bissau,6,29.4,38.69,23,38,0,0.0,High
+SVK,Slovakia,28,28.1,38.72,20,41,1,0.04,High
+ZIM,Zimbabwe,7,27.7,39.21,21,36,0,0.0,High
+CPV,"Cabo Verde",7,27.2,39.53,17,36,1,0.14,High
+OMA,Oman,4,28.4,40.18,22,39,0,0.0,High
+AUT,Austria,84,30.0,42.07,19,51,6,0.07,High
+EST,Estonia,24,29.8,42.8,18,45,0,0.0,High
+ARU,Aruba,6,28.3,44.15,21,42,0,0.0,High
+GUA,Guatemala,16,29.0,44.47,17,42,2,0.13,High
+UAE,"UA Emirates",13,25.8,45.2,17,40,0,0.0,High
+SWE,Sweden,127,28.8,45.85,18,62,16,0.13,High
+GEO,Georgia,28,27.6,47.56,16,55,7,0.25,High
+CHI,Chile,48,28.9,47.71,16,58,2,0.04,High
+SOL,"Solomon Islands",2,23.7,48.28,17,31,0,0.0,High
+FIN,Finland,57,29.0,51.02,13,57,0,0.0,High
+TKM,Turkmenistan,6,23.7,54.75,18,40,0,0.0,High
+ECU,Ecuador,41,29.7,55.39,17,58,6,0.15,High
+DOM,"Dominican Republic",59,26.2,55.46,17,58,3,0.05,High
+VEN,Venezuela,31,30.2,60.63,19,61,0,0.0,High
+NAM,Namibia,4,31.2,60.75,24,44,0,0.0,High
+CMR,Cameroon,6,28.5,61.38,17,38,0,0.0,High
+BEN,Benin,5,26.1,61.79,17,39,0,0.0,High
+LBN,Lebanon,9,28.1,67.3,17,47,0,0.0,High
+ISL,Iceland,5,31.0,68.06,24,47,0,0.0,High
+YEM,Yemen,4,23.5,78.39,16,39,0,0.0,High
+SWZ,Eswatini,3,23.6,80.64,16,36,0,0.0,High
+KUW,Kuwait,9,30.0,81.23,16,46,0,0.0,High
+PLE,Palestine,8,26.9,83.46,19,50,0,0.0,High
+ALB,Albania,8,28.9,92.73,16,49,2,0.25,High
+LUX,Luxembourg,13,31.1,93.05,21,61,0,0.0,High
+KSA,"Saudi Arabia",8,27.4,108.41,17,53,0,0.0,High
+GER,Germany,464,27.4,23.28,16,55,111,0.24,Medium-High
+MAR,Morocco,61,26.3,23.34,18,45,20,0.33,Medium-High
+ITA,Italy,404,27.0,23.4,17,55,87,0.21,Medium-High
+SRB,Serbia,114,28.8,23.44,17,40,29,0.25,Medium-High
+ISR,Israel,89,24.7,23.6,17,37,11,0.12,Medium-High
+ESA,"El Salvador",8,28.2,23.81,23,37,0,0.0,Medium-High
+ETH,Ethiopia,33,24.6,23.89,18,42,4,0.12,Medium-High
+HUN,Hungary,183,26.8,23.99,16,45,31,0.17,Medium-High
+GBR,"Great Britain",365,27.5,24.06,16,57,149,0.41,Medium-High
+GRE,Greece,100,27.3,24.07,16,45,10,0.1,Medium-High
+JOR,Jordan,12,26.8,24.35,16,36,1,0.08,Medium-High
+PAR,Paraguay,29,24.7,24.36,20,41,0,0.0,Medium-High
+JPN,Japan,443,26.4,24.65,14,48,82,0.18,Medium-High
+THA,Thailand,52,25.7,24.78,13,40,6,0.12,Medium-High
+ANG,Angola,25,26.9,24.84,20,38,0,0.0,Medium-High
+AIN,AIN,32,25.1,24.9,17,38,6,0.19,Medium-High
+NZL,"New Zealand",214,27.0,25.38,19,51,49,0.23,Medium-High
+CAF,"Centr Afric Re",4,23.7,25.47,19,30,0,0.0,Medium-High
+NOR,Norway,109,28.5,25.57,17,46,23,0.21,Medium-High
+SGP,Singapore,23,25.2,25.85,18,36,1,0.04,Medium-High
+PAN,Panama,8,26.4,26.02,19,35,1,0.13,Medium-High
+NIG,Niger,7,22.7,26.08,16,30,0,0.0,Medium-High
+NED,Netherlands,298,27.8,26.18,18,54,115,0.39,Medium-High
+BUL,Bulgaria,46,25.4,26.45,18,39,7,0.15,Medium-High
+UKR,Ukraine,142,26.8,26.67,16,39,16,0.11,Medium-High
+SLO,Slovenia,95,28.6,26.86,19,41,3,0.03,Medium-High
+CAM,Cambodia,3,24.3,27.39,18,31,0,0.0,Medium-High
+COK,"Cook Islands",2,23.8,27.45,19,29,0,0.0,Medium-High
+TUN,Tunisia,26,26.7,27.46,18,44,3,0.12,Medium-High
+DEN,Denmark,131,27.9,27.66,17,48,41,0.31,Medium-High
+MEX,Mexico,109,27.0,27.92,17,56,8,0.07,Medium-High
+BRU,"Brunei Darussalam",3,20.3,27.98,16,28,0,0.0,Medium-High
+USA,"United States",684,26.9,28.03,16,60,317,0.46,Medium-High
+IRL,Ireland,144,27.5,28.43,17,50,9,0.06,Medium-High
+FRA,France,617,27.3,28.47,14,49,184,0.3,Medium-High
+AZE,Azerbaijan,48,27.4,28.61,20,38,7,0.15,Medium-High
+SUI,Switzerland,137,27.0,28.67,20,62,10,0.07,Medium-High
+CRO,Croatia,73,29.4,28.96,17,44,20,0.27,Medium-High
+CZE,Czechia,111,27.2,29.15,17,43,9,0.08,Medium-High
+HAI,Haiti,7,24.2,29.28,15,34,0,0.0,Medium-High
+EGY,Egypt,157,25.7,29.52,14,45,3,0.02,Medium-High
+POL,Poland,226,28.1,29.76,17,59,28,0.12,Medium-High
+MON,Monaco,6,26.5,30.13,19,37,0,0.0,Medium-High
+RSA,"South Africa",142,27.4,30.14,18,49,21,0.15,Medium-High
+TPE,"Chinese Taipei",60,27.8,30.54,20,43,8,0.13,Medium-High
+BEL,Belgium,178,28.1,30.57,19,53,10,0.06,Medium-High
+ARG,Argentina,143,27.8,30.62,16,56,19,0.13,Medium-High
+TUR,"Türkiye",101,26.7,30.77,17,52,11,0.11,Medium-High
+BIH,"Bosnia & Herzegovina",5,25.9,31.0,19,33,0,0.0,Medium-High
+RWA,Rwanda,7,26.8,31.14,19,39,0,0.0,Medium-High
+BAH,Bahamas,19,24.7,31.25,18,40,0,0.0,Medium-High
+LAT,Latvia,29,27.0,15.0,19,35,0,0.0,Medium-Low
+UGA,Uganda,25,26.0,15.39,21,36,2,0.08,Medium-Low
+MOZ,Mozambique,7,24.6,15.42,18,30,0,0.0,Medium-Low
+GUI,Guinea,25,22.6,15.99,15,32,0,0.0,Medium-Low
+MKD,"North Macedonia",6,23.2,16.33,17,29,0,0.0,Medium-Low
+ANT,"Antigua and Barbuda",5,22.3,16.51,16,29,0,0.0,Medium-Low
+URU,Uruguay,27,25.5,16.58,20,36,0,0.0,Medium-Low
+SYR,Syria,6,24.9,16.61,19,31,0,0.0,Medium-Low
+BUR,"Burkina Faso",8,25.4,16.67,18,31,0,0.0,Medium-Low
+COM,Comoros,4,24.6,16.7,18,27,0,0.0,Medium-Low
+CIV,"Côte d'Ivoire",13,28.8,16.85,24,37,1,0.08,Medium-Low
+AFG,Afghanistan,6,25.7,16.87,21,33,0,0.0,Medium-Low
+SUR,Suriname,5,25.1,17.2,18,31,0,0.0,Medium-Low
+CHN,China,435,25.4,17.29,12,37,167,0.38,Medium-Low
+ARM,Armenia,15,27.1,17.3,21,36,4,0.27,Medium-Low
+CRC,"Costa Rica",6,25.5,17.3,19,31,0,0.0,Medium-Low
+PER,Peru,26,27.6,17.39,21,39,1,0.04,Medium-Low
+LBR,Liberia,8,25.9,17.49,20,33,0,0.0,Medium-Low
+NCA,Nicaragua,7,24.1,17.56,19,32,0,0.0,Medium-Low
+FSM,Micronesia,3,26.8,17.74,21,31,0,0.0,Medium-Low
+SUD,Sudan,4,22.1,18.23,16,28,0,0.0,Medium-Low
+DMA,Dominica,4,23.4,18.67,19,30,1,0.25,Medium-Low
+MAS,Malaysia,26,25.1,18.68,18,37,3,0.12,Medium-Low
+VIE,Vietnam,16,25.8,18.76,19,34,0,0.0,Medium-Low
+GAM,Gambia,7,24.6,18.84,19,31,0,0.0,Medium-Low
+KEN,Kenya,76,26.9,19.04,20,40,11,0.14,Medium-Low
+CGO,Congo,4,28.6,19.24,24,35,0,0.0,Medium-Low
+GAB,Gabon,5,25.0,19.38,18,29,0,0.0,Medium-Low
+KAZ,Kazakhstan,79,26.6,19.58,18,38,8,0.1,Medium-Low
+MNE,Montenegro,19,25.8,19.65,19,34,0,0.0,Medium-Low
+MDA,"Republic of Moldova",26,26.4,19.74,19,37,4,0.15,Medium-Low
+JAM,Jamaica,65,26.4,19.75,20,38,6,0.09,Medium-Low
+NGR,Nigeria,86,25.6,19.77,17,38,0,0.0,Medium-Low
+SEN,Senegal,11,27.4,20.01,21,36,0,0.0,Medium-Low
+KOS,Kosovo,9,25.8,20.45,16,32,2,0.22,Medium-Low
+KGZ,Kyrgyzstan,16,27.1,20.86,20,38,6,0.38,Medium-Low
+BAN,Bangladesh,5,23.8,20.89,18,31,0,0.0,Medium-Low
+MGL,Mongolia,32,26.8,21.05,20,43,1,0.03,Medium-Low
+IRI,"IR Iran",41,26.4,21.22,16,38,12,0.29,Medium-Low
+BER,Bermuda,8,26.8,21.42,21,37,0,0.0,Medium-Low
+UZB,Uzbekistan,88,24.6,21.42,16,44,13,0.15,Medium-Low
+BRN,Bahrain,14,27.4,22.01,19,35,4,0.29,Medium-Low
+ALG,Algeria,46,27.1,22.14,18,39,3,0.07,Medium-Low
+KOR,Korea,159,26.2,22.2,17,43,58,0.36,Medium-Low
+SAM,Samoa,24,27.3,22.2,20,39,0,0.0,Medium-Low
+ISV,"Virgin Islands, US",5,22.9,22.25,18,32,0,0.0,Medium-Low
+IND,India,113,26.8,22.27,14,44,22,0.2,Medium-Low
+EOR,EOR,37,27.4,22.61,20,44,1,0.03,Medium-Low
+MYA,Myanmar,2,20.6,22.9,16,25,0,0.0,Medium-Low
+FIJ,Fiji,36,26.2,22.91,15,35,14,0.39,Medium-Low
+GUY,Guyana,5,24.3,22.98,18,30,0,0.0,Medium-Low
+ROU,Romania,101,26.4,23.23,17,41,21,0.21,Medium-Low
+AND,Andorra,2,24.7,0.0,25,25,0,0.0,Low
+BIZ,Belize,1,31.3,0.0,31,31,0,0.0,Low
+LIE,Liechtenstein,1,20.4,0.0,20,20,0,0.0,Low
+NRU,Nauru,1,23.2,0.0,23,23,0,0.0,Low
+SOM,Somalia,1,26.1,0.0,26,26,0,0.0,Low
+LES,Lesotho,3,28.0,0.44,27,29,0,0.0,Low
+MTN,Mauritania,2,23.2,0.55,22,24,0,0.0,Low
+PLW,Palau,3,18.5,0.88,17,19,0,0.0,Low
+LCA,"Saint Lucia",5,23.1,1.22,22,25,2,0.4,Low
+MAW,Malawi,3,26.1,2.11,24,27,0,0.0,Low
+CAY,"Cayman Islands",4,19.9,2.57,18,22,0,0.0,Low
+MAD,Madagascar,7,22.9,3.08,21,25,0,0.0,Low
+KIR,Kiribati,3,17.4,3.68,16,20,0,0.0,Low
+GEQ,"Equatorial Guinea",3,22.9,4.42,21,26,0,0.0,Low
+GHA,Ghana,9,24.3,4.93,21,28,0,0.0,Low
+HON,Honduras,4,28.7,5.42,26,32,0,0.0,Low
+TUV,Tuvalu,2,22.7,5.92,20,25,0,0.0,Low
+PRK,"DPR Korea",15,23.3,6.1,19,30,8,0.53,Low
+CHA,Chad,3,33.3,6.42,30,36,0,0.0,Low
+COD,"DR Congo",6,23.3,6.48,20,28,0,0.0,Low
+LBA,Libya,6,21.2,6.56,18,24,0,0.0,Low
+MLT,Malta,5,22.8,6.64,19,27,0,0.0,Low
+TLS,Timor-Leste,4,23.4,6.76,19,26,0,0.0,Low
+SLE,"Sierra Leone",4,21.5,6.88,18,25,0,0.0,Low
+MDV,Maldives,5,21.3,7.51,17,25,0,0.0,Low
+IRQ,Iraq,23,23.2,7.66,20,30,0,0.0,Low
+TJK,Tajikistan,14,26.2,7.84,21,32,3,0.21,Low
+STP,"Sao Tome & Principe",3,24.2,8.11,21,28,0,0.0,Low
+BOT,Botswana,15,24.4,8.19,20,29,5,0.33,Low
+MRI,Mauritius,12,26.9,8.63,23,32,0,0.0,Low
+VIN,StVincent&Grenadines,4,21.4,8.8,17,25,0,0.0,Low
+MLI,Mali,24,22.8,8.85,19,32,0,0.0,Low
+BAR,Barbados,4,27.3,8.99,24,32,0,0.0,Low
+DJI,Djibouti,7,25.0,9.16,20,28,0,0.0,Low
+PNG,"Papua New Guinea",7,27.0,9.65,24,34,0,0.0,Low
+SKN,"St Kitts and Nevis",3,20.0,10.11,16,22,0,0.0,Low
+INA,Indonesia,29,26.0,10.51,20,35,3,0.1,Low
+PHI,Philippines,23,25.6,11.3,18,32,4,0.17,Low
+SEY,Seychelles,3,24.1,11.32,19,27,0,0.0,Low
+BHU,Bhutan,3,25.4,11.76,21,29,0,0.0,Low
+MHL,"Marshall Islands",4,23.9,11.82,19,28,0,0.0,Low
+ASA,"American Samoa",2,21.9,11.87,18,25,0,0.0,Low
+IVB,"Virgin Islands, B",4,23.5,11.94,18,28,0,0.0,Low
+LAO,"Lao PDR",4,22.2,12.53,20,28,0,0.0,Low
+SSD,"South Sudan",14,26.8,14.19,18,31,0,0.0,Low
+BDI,Burundi,7,22.7,14.43,14,27,0,0.0,Low
+NEP,Nepal,7,23.5,14.48,18,31,0,0.0,Low
+HKG,"Hong Kong, China",35,26.8,14.54,18,33,4,0.11,Low
+PUR,"Puerto Rico",51,27.7,14.66,19,38,2,0.04,Low
+ZAM,Zambia,31,24.5,14.73,20,39,1,0.03,Low
+TGA,Tonga,4,21.9,14.75,19,28,0,0.0,Low
+GUM,Guam,8,27.4,14.95,22,33,0,0.0,Low

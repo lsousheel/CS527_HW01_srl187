@@ -1,0 +1,29 @@
+discipline,gender,avg_height_cm,medal_count,ideal_height_range,pct_in_ideal_range
+"3x3 Basketball",Female,183.3,12,175.0-188.0,66.7
+"3x3 Basketball",Male,197.0,12,191.0-200.0,66.7
+Athletics,Female,170.4,118,162.0-178.0,63.6
+Athletics,Male,183.7,109,176.0-190.0,69.7
+Badminton,Female,166.5,12,162.0-170.0,83.3
+Badminton,Male,180.2,12,168.0-185.0,66.7
+Basketball,Female,185.1,36,178.0-191.0,66.7
+Basketball,Male,201.1,36,193.0-208.0,69.4
+"Beach Volleyball",Female,182.3,6,175.0-181.0,66.7
+"Beach Volleyball",Male,196.3,6,190.0-194.0,66.7
+Boxing,Female,169.0,24,160.0-175.0,75.0
+Boxing,Male,178.7,28,168.0-187.0,64.3
+Football,Female,170.2,62,164.0-174.0,64.5
+Football,Male,182.2,62,176.0-188.0,66.1
+Golf,Female,172.3,3,165.0-171.0,66.7
+Golf,Male,184.3,3,180.0-180.0,66.7
+Handball,Female,176.2,47,169.0-180.0,66.0
+Handball,Male,193.4,47,189.0-198.0,66.0
+"Rugby Sevens",Female,168.3,38,162.0-173.0,71.1
+"Rugby Sevens",Male,183.2,40,174.0-192.0,80.0
+"Sport Climbing",Female,162.5,6,157.0-164.0,83.3
+"Sport Climbing",Male,171.8,6,162.0-174.0,66.7
+Tennis,Female,174.3,12,164.0-177.0,66.7
+Tennis,Male,188.8,12,184.0-193.0,83.3
+Volleyball,Female,185.9,39,178.0-193.0,71.8
+Volleyball,Male,198.7,39,194.0-204.0,66.7
+"Water Polo",Female,177.6,39,174.0-180.0,66.7
+"Water Polo",Male,193.9,39,189.0-198.0,69.2

@@ -1,0 +1,93 @@
+country,total_medals,unique_medalists,top_10_athletes_share,most_decorated_athlete,medal_count
+AIN,6,6,100.0%,"ANDREEVA Mirra",1
+Albania,2,2,100.0%,"VALIEV Chermen",1
+Algeria,3,3,100.0%,"SEDJATI Djamel",1
+Argentina,19,19,52.6%,"TORRES GIL Jose",1
+Armenia,4,4,100.0%,"DAVTYAN Artur",1
+Australia,121,93,26.4%,"O'CALLAGHAN Mollie",5
+Austria,6,6,100.0%,"VADLAU Lara",1
+Azerbaijan,7,7,100.0%,"MAGOMEDOV Magomedkhan",1
+Bahrain,4,4,100.0%,"YAVI Winfred",1
+Belgium,10,9,100.0%,"EVENEPOEL Remco",2
+Botswana,5,4,100.0%,"TEBOGO Letsile",2
+Brazil,67,61,23.9%,"ANDRADE Rebeca",4
+Bulgaria,7,7,100.0%,"KIMIA Alizadeh",1
+"Cabo Verde",1,1,100.0%,"de PINA David",1
+Canada,55,50,27.3%,"McINTOSH Summer",4
+Chile,2,2,100.0%,"CROVETTO CHADID Francisca",1
+China,167,130,19.2%,"ZHANG Yufei",6
+"Chinese Taipei",8,8,100.0%,"CHEN Nien Chin",1
+Colombia,4,4,100.0%,"BARAJAS Angel",1
+Croatia,20,20,50.0%,"ELKASEVIC Sandra",1
+Cuba,9,9,100.0%,"ALBA Rafael",1
+Cyprus,1,1,100.0%,"KONTIDES Pavlos",1
+Czechia,9,9,100.0%,"RUBES Martin",1
+"Côte d'Ivoire",1,1,100.0%,"CISSE Cheick Sallah",1
+"DPR Korea",8,7,100.0%,"KIM Mi Rae",2
+Denmark,41,41,24.4%,"HRNIC Edi",1
+Dominica,1,1,100.0%,"LAFOND Thea",1
+"Dominican Republic",3,3,100.0%,"PINALES Cristian Javier",1
+EOR,1,1,100.0%,"DJANKEU NGAMBA Cindy Winner",1
+Ecuador,6,5,100.0%,"PINTADO Brian Daniel",2
+Egypt,3,3,100.0%,"ELSAYED Mohamed",1
+Ethiopia,4,4,100.0%,"ASSEFA Tigst",1
+Fiji,14,14,71.4%,"RAVUTAUMADA Selesitino",1
+France,184,168,12.5%,"MARCHAND Leon",5
+Georgia,7,7,100.0%,"PETRIASHVILI Geno",1
+Germany,111,104,15.3%,"WERTH Isabell",2
+"Great Britain",149,131,14.1%,"FINUCANE Emma",3
+Greece,10,10,100.0%,"FITSIOU Zoi",1
+Grenada,2,2,100.0%,"PETERS Anderson",1
+Guatemala,2,2,100.0%,"BROL CARDENAS Jean Pierre",1
+"Hong Kong, China",4,3,100.0%,"HAUGHEY Siobhan Bernadette",2
+Hungary,31,25,51.6%,"CSIPES Tamara",3
+"IR Iran",12,12,83.3%,"ESMAEILI LEIVESI Saeid",1
+India,22,21,50.0%,"BHAKER Manu",2
+Indonesia,3,3,100.0%,"JUNIANSYAH Rizki",1
+Ireland,9,8,100.0%,"WIFFEN Daniel",2
+Israel,11,11,90.9%,"KANTOR Sharon",1
+Italy,87,80,19.5%,"CECCON Thomas",2
+Jamaica,6,6,100.0%,"THOMPSON Kishane",1
+Japan,82,70,26.8%,"OKA Shinnosuke",4
+Jordan,1,1,100.0%,"KAREEM Zaid",1
+Kazakhstan,8,8,100.0%,"ZHADRAYEV Demeu",1
+Kenya,11,9,100.0%,"CHEBET Beatrice",2
+Korea,58,46,37.9%,"LIM Sihyeon",3
+Kosovo,2,2,100.0%,"FAZLIU Laura",1
+Kyrgyzstan,6,6,100.0%,"TYNYBEKOVA Aisuluu",1
+Lithuania,7,7,100.0%,"VINGELIS Sarunas",1
+Malaysia,3,3,100.0%,"SOH Wooi Yik",1
+Mexico,8,7,100.0%,"OLVERA IBARRA Osmar",2
+Mongolia,1,1,100.0%,"BAVUUDORJ Baasankhuu",1
+Morocco,20,20,50.0%,"TAHIF Adil",1
+Netherlands,115,107,15.7%,"HASSAN Sifan",3
+"New Zealand",49,43,32.7%,"CARRINGTON Lisa",3
+Norway,23,23,43.5%,"INGEBRIGTSEN Jakob",1
+Pakistan,1,1,100.0%,"NADEEM Arshad",1
+Panama,1,1,100.0%,"BYLON Atheyna Bibeichi",1
+Peru,1,1,100.0%,"PESCHIERA Stefano",1
+Philippines,4,3,100.0%,"YULO Carlos Edriel",2
+Poland,28,28,35.7%,"ZWOLINSKA Klaudia",1
+Portugal,5,4,100.0%,"LEITAO Iuri",2
+"Puerto Rico",2,2,100.0%,"RIVERA Sebastian C",1
+Qatar,1,1,100.0%,"BARSHIM Mutaz Essa",1
+"Republic of Moldova",4,4,100.0%,"NICHITA Anastasia",1
+Romania,21,16,71.4%,"VRINCEANU Ioana",2
+"Saint Lucia",2,1,100.0%,"ALFRED Julien",2
+Serbia,29,29,34.5%,"VICO Nemanja",1
+Singapore,1,1,100.0%,"MAEDER Maximilian",1
+Slovakia,1,1,100.0%,"BENUS Matej",1
+Slovenia,3,3,100.0%,"VODISEK Toni",1
+"South Africa",21,20,52.4%,"SMITH Tatjana",2
+Spain,82,80,14.6%,"PEREZ Maria",2
+Sweden,16,14,75.0%,"SJOESTROEM Sarah",2
+Switzerland,10,10,100.0%,"ROEOESLI Roman",1
+Tajikistan,3,3,100.0%,"BOLTAEV Davlat",1
+Thailand,6,6,100.0%,"VITIDSARN Kunlavut",1
+Tunisia,3,3,100.0%,"KATOUSSI Firas",1
+"Türkiye",11,11,90.9%,"AKGUL Taha",1
+Uganda,2,2,100.0%,"CHEMUTAI Peruth",1
+Ukraine,16,15,68.8%,"KHARLAN Olga",2
+"United States",317,254,12.0%,"SMITH Regan",5
+Uzbekistan,13,13,76.9%,"OSIPOVA Svetlana",1
+Zambia,1,1,100.0%,"SAMUKONGA Muzala",1

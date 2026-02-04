@@ -1,0 +1,9 @@
+country,male_rank,female_rank,male_medals,female_medals,dominant_gender,top_male_sport,top_female_sport
+USA,1,1,143,187,Female,Swimming,Swimming
+FRA,2,6,126,61,Male,Football,Handball
+GBR,3,3,81,81,Equal,Athletics,Athletics
+CHN,4,2,56,112,Female,"Artistic Gymnastics",Swimming
+GER,5,7,55,58,Female,Hockey,Football
+NED,7,5,49,69,Female,Hockey,Hockey
+AUS,8,4,47,76,Female,Swimming,Swimming
+ITA,10,9,43,45,Female,Swimming,Volleyball
